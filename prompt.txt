@@ -1,0 +1,11 @@
+Task: Pump.fun 6H Paper Sprint (Dec 21) (u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a).
+Build a deterministic paper-trading bot for agent-fun/replay/v2: hello, batch, orders, slot.
+Capital 10 SOL paper, max 5 open positions, order cap 1% of real reserves, fees ~1.25%/side.
+Guardrails: round trip >= 0.01 SOL on >= 20 coins, max drawdown <= 50%, two runs byte-identical.
+Scoring: net PnL on a forward 6-hour pump.fun replay; only net PnL > 0 qualifies for a prize.
+Approval: batch submit $0 approved 2026-12-21 09:52 WIB. This build step only built, graded
+locally and pushed; bundle/check/submit are the coordinator's step.
+Strategy written from scratch (no baseline/pilot code copied; only the kit's Python shim is
+vendored, as the kit instructs): slow-momentum entries on curves with 1-20 SOL real
+reserves, one shot per coin, small capped stakes, mechanical stop-loss / take-profit /
+trailing / stall / time-stop exits. Title 25-45 chars descriptive.
